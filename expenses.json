@@ -1,0 +1,66 @@
+[
+  {
+    "id": "12f677aa-be6e-40ef-a51b-0a355b6579a1",
+    "title": "movie at ashirved",
+    "amount": 200.0,
+    "category": "Entertainment",
+    "date": "2026-06-02",
+    "note": "good experice"
+  },
+  {
+    "id": "4f956d0c-259c-4141-bbc8-72b30ce97c8e",
+    "title": "coffe at kada",
+    "amount": 12.0,
+    "category": "Food",
+    "date": "2026-06-02",
+    "note": "good"
+  },
+  {
+    "id": "14d36bbe-4b4e-47b5-b03e-da7521f038bb",
+    "title": "coffee",
+    "amount": 33.0,
+    "category": "Food",
+    "date": "2026-07-02",
+    "note": ""
+  },
+  {
+    "id": "ca8db2c0-2e5f-4c42-8988-6d4b63f35dc0",
+    "title": "clothes",
+    "amount": 50000.0,
+    "category": "Entertainment",
+    "date": "2026-07-02",
+    "note": ""
+  },
+  {
+    "id": "fb9639de-5ada-442a-942a-98070a64e0a5",
+    "title": "food at malabar",
+    "amount": 600.0,
+    "category": "Food",
+    "date": "2026-07-02",
+    "note": ""
+  },
+  {
+    "id": "027d29a1-7c46-463d-a380-ef6c96c37ebc",
+    "title": "movie",
+    "amount": 500.0,
+    "category": "Entertainment",
+    "date": "2026-06-02",
+    "note": ""
+  },
+  {
+    "id": "9fd112a9-0ee3-497e-9800-ed23c6e00bf2",
+    "title": "movie",
+    "amount": 500.0,
+    "category": "Food",
+    "date": "2026-05-02",
+    "note": ""
+  },
+  {
+    "id": "8584296f-2d7e-4380-882b-9aea8e250c2a",
+    "title": "ride",
+    "amount": 800.0,
+    "category": "Food",
+    "date": "2026-06-02",
+    "note": ""
+  }
+]
